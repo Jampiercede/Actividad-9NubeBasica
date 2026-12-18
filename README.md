@@ -3,6 +3,8 @@
 Cotizador de materiales de ferretería desplegado en **Vercel** (PaaS).
 Sistemas Distribuidos · UTM Online — Jampier Cedeño Galeas y Endris Sánchez Vernaza.
 
+**App en línea:** https://ferrecotiza-utm.vercel.app
+
 ## Qué hace
 - Muestra el catálogo de productos (consulta a la función serverless `GET /api/productos`).
 - Permite buscar y filtrar por categoría.
